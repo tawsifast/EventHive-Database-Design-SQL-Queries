@@ -5,7 +5,7 @@ PostgreSQL database schema design and reporting queries for **EventHive**, an ev
 ## Links
 
 - **ERD Diagram:** [View ERD](https://drive.google.com/file/d/19KToKTa0MWdpKf8aJEUrmYSzIDMD2Ldy/view?usp=sharing)
-- **Viva Video:** _Add your viva video link here_
+- **Viva Video:** [Watch Viva Video](https://drive.google.com/drive/folders/1F9J_NGgwhboWZNyXa99LkxdZWnFG_Bg4?usp=drive_link)
 
 ## Database Overview
 
